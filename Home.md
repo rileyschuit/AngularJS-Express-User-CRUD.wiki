@@ -16,6 +16,6 @@ ssh to ip -> qkview -> scp file -> upload to iHealth api -> pull findings into d
 2.  Cron like service  
   
 ### Research:  
-1.  Best ssh client options, tmsh options for scp  
-2.  Best cron like application in node  
-3.  Best email utility
+1.  Best ssh client options, tmsh options for scp  - done  
+2.  Best cron like application in node  - done  
+3.  Best email utility - node mailer, need to test  
